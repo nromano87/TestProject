@@ -1,0 +1,3 @@
+Browse folders from a deep link.
+Show counts and sizes for the current view.
+Upload and download a file.

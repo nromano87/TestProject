@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "iBQFne0HgModzQZ/uuyMA3TbUJ0NbyZgglw4990ck+4=",
+  "Source": "TestProject",
+  "BasePath": "_content/TestProject",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "TestProject/wwwroot",
+      "Source": "TestProject",
+      "ContentRoot": "/Users/natalie/Downloads/TestProject/wwwroot/",
+      "BasePath": "_content/TestProject",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/natalie/Downloads/TestProject/wwwroot/index.html",
+      "SourceId": "TestProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/natalie/Downloads/TestProject/wwwroot/",
+      "BasePath": "_content/TestProject",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ]
+}
