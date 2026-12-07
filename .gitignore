@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Dependencies
+node_modules/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+.idea/
+
+# macOS
+.DS_Store
