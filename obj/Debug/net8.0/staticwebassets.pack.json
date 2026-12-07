@@ -1,6 +1,38 @@
 {
   "Files": [
     {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/app.js",
+      "PackagePath": "staticwebassets/app.js"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/copy.ts",
+      "PackagePath": "staticwebassets/functions/copy.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/delete.ts",
+      "PackagePath": "staticwebassets/functions/delete.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/kebabMenu.ts",
+      "PackagePath": "staticwebassets/functions/kebabMenu.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/listing.ts",
+      "PackagePath": "staticwebassets/functions/listing.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/move.ts",
+      "PackagePath": "staticwebassets/functions/move.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/search.ts",
+      "PackagePath": "staticwebassets/functions/search.ts"
+    },
+    {
+      "Id": "/Users/natalie/Downloads/TestProject/wwwroot/functions/upload.ts",
+      "PackagePath": "staticwebassets/functions/upload.ts"
+    },
+    {
       "Id": "/Users/natalie/Downloads/TestProject/wwwroot/index.html",
       "PackagePath": "staticwebassets/index.html"
     },

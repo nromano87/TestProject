@@ -24,3 +24,7 @@
 /Users/natalie/Downloads/TestProject/obj/Debug/net8.0/TestProject.pdb
 /Users/natalie/Downloads/TestProject/obj/Debug/net8.0/TestProject.genruntimeconfig.cache
 /Users/natalie/Downloads/TestProject/obj/Debug/net8.0/ref/TestProject.dll
+/Users/natalie/Downloads/TestProject/obj/Debug/net8.0/TestProject.sourcelink.json
+/Users/natalie/Downloads/TestProject/bin/Debug/net8.0/package-lock.json
+/Users/natalie/Downloads/TestProject/bin/Debug/net8.0/package.json
+/Users/natalie/Downloads/TestProject/bin/Debug/net8.0/tsconfig.json
